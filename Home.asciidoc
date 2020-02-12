@@ -1,2 +1,1 @@
-<!-- size 3: enlargen text = BEST one [30.01.2020] -->
-<img src="https://user-images.githubusercontent.com/23309041/73472334-29dbb080-438b-11ea-832f-3d32ad66c6d4.png" alt="flowchartmanual_200130_wiki_cover_page_XL_larger" width="780"/>
+image::https://user-images.githubusercontent.com/23309041/73472334-29dbb080-438b-11ea-832f-3d32ad66c6d4.png[flowchartmanual_200130_wiki_cover_page_XL_larger]
